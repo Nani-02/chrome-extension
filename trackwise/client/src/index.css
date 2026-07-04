@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-100;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+/* Glassmorphism panel styles */
+.glass-panel {
+  @apply bg-panel-light dark:bg-panel-dark backdrop-blur-md border border-glass-light dark:border-glass-dark shadow-glass-light dark:shadow-glass-dark rounded-2xl;
+}
+
+/* Glassmorphism input styles */
+.glass-input {
+  @apply bg-white/40 dark:bg-slate-900/40 backdrop-blur-xs border border-slate-200 dark:border-slate-800 focus:border-primary-500 focus:ring-1 focus:ring-primary-500 rounded-lg outline-none transition-all duration-200;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-slate-700 rounded-full hover:bg-slate-400 dark:hover:bg-slate-600;
+}
+
+/* Productivity ratings glow effects */
+.glow-productive {
+  box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+}
+
+.glow-unproductive {
+  box-shadow: 0 0 15px rgba(244, 63, 94, 0.15);
+}
+
+.glow-neutral {
+  box-shadow: 0 0 15px rgba(100, 116, 139, 0.15);
+}
+
+/* Grid overlay for activity heatmap */
+.activity-heatmap-grid {
+  display: grid;
+  grid-template-columns: repeat(53, minmax(0, 1fr));
+  gap: 3px;
+}

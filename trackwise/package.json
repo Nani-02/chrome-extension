@@ -1,0 +1,20 @@
+{
+  "name": "trackwise-monorepo",
+  "version": "1.0.0",
+  "description": "TrackWise - AI-Powered Time Tracking & Productivity Analytics Monorepo",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server",
+    "extension"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "dev:server": "npm run dev --workspace=server",
+    "dev:client": "npm run dev --workspace=client",
+    "dev:extension": "npm run dev --workspace=extension",
+    "build:client": "npm run build --workspace=client",
+    "build:extension": "npm run build --workspace=extension",
+    "build:all": "npm run build:client && npm run build:extension"
+  }
+}
